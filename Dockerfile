@@ -1,0 +1,6 @@
+FROM metabase/metabase:latest
+
+EXPOSE 3000
+
+ENV MB_JETTY_HOST=0.0.0.0
+ENV MB_JETTY_PORT=3000
